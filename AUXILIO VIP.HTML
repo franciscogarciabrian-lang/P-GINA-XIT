@@ -1,0 +1,897 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DEGX LEGIT 👹</title>
+
+<style>
+body{
+    margin:0;
+    background:linear-gradient(135deg,#001f3f,#003366,#004c99);
+    font-family:Arial, Helvetica, sans-serif;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+    overflow:hidden;
+}
+
+/* LÍNEAS LATERALES */
+.side-line{
+    position:fixed;
+    top:0;
+    width:6px;
+    height:100%;
+    animation:lineMove 3s linear infinite;
+}
+
+.left{
+    left:0;
+    background:linear-gradient(to bottom, #00cfff, #ffffff, #00cfff);
+    box-shadow:0 0 20px #00cfff, 0 0 40px #ffffff;
+}
+
+.right{
+    right:0;
+    background:linear-gradient(to bottom, #ffffff, #00cfff, #ffffff);
+    box-shadow:0 0 20px #ffffff, 0 0 40px #00cfff;
+}
+
+@keyframes lineMove{
+    0%{ filter:brightness(1); }
+    50%{ filter:brightness(1.6); }
+    100%{ filter:brightness(1); }
+}
+
+/* PANEL */
+.panel{
+    width:340px;
+    background:#0a1f3d;
+    border:3px solid #00cfff;
+    border-radius:25px;
+    padding:25px;
+    box-shadow:0 0 30px #00cfff;
+    animation:panelGlow 2s infinite alternate;
+    color:white;
+}
+
+@keyframes panelGlow{
+    from{ box-shadow:0 0 20px #00cfff; }
+    to{ box-shadow:0 0 45px #ffffff; }
+}
+
+.title{
+    text-align:center;
+    font-size:22px;
+    font-weight:bold;
+    margin-bottom:25px;
+    text-shadow:0 0 15px #00cfff;
+}
+
+.option{
+    background:#112b52;
+    padding:12px;
+    border-radius:15px;
+    margin-bottom:15px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    box-shadow:0 0 10px rgba(0,207,255,0.5);
+}
+
+.switch{
+    position:relative;
+    width:45px;
+    height:22px;
+}
+
+.switch input{
+    display:none;
+}
+
+.slider{
+    position:absolute;
+    cursor:pointer;
+    background:#444;
+    border-radius:20px;
+    top:0;left:0;right:0;bottom:0;
+    transition:0.3s;
+}
+
+.slider:before{
+    content:"";
+    position:absolute;
+    height:18px;
+    width:18px;
+    left:2px;
+    bottom:2px;
+    background:white;
+    border-radius:50%;
+    transition:0.3s;
+}
+
+input:checked + .slider{
+    background:#00cfff;
+    box-shadow:0 0 15px #00cfff;
+}
+
+input:checked + .slider:before{
+    transform:translateX(23px);
+}
+
+.range-container{
+    margin-top:10px;
+    font-weight:bold;
+}
+
+input[type=range]{
+    width:100%;
+    margin-top:8px;
+    accent-color:#00cfff;
+}
+
+.button{
+    margin-top:25px;
+    background:#00cfff;
+    color:#001f3f;
+    text-align:center;
+    padding:15px;
+    border-radius:20px;
+    font-weight:bold;
+    font-size:17px;
+    cursor:pointer;
+    box-shadow:0 0 25px #00cfff;
+    transition:0.3s;
+}
+
+.button:hover{
+    transform:scale(1.05);
+    background:#ffffff;
+}
+</style>
+</head>
+
+<body>
+
+<div class="side-line left"></div>
+<div class="side-line right"></div>
+
+<div class="panel">
+
+<div class="title">DEGX LEGIT 👹</div>
+
+<!-- TODAS DESACTIVADAS -->
+<div class="option">
+<span>AUXILIO DE MIRA</span>
+<label class="switch">
+<input type="checkbox">
+<span class="slider"></span>
+</label>
+</div>
+
+<div class="option">
+<span>ESTABILIZADOR XIT 🌪️</span>
+<label class="switch">
+<input type="checkbox">
+<span class="slider"></span>
+</label>
+</div>
+
+<div class="option">
+<span>SENSIBILIDAD 👹</span>
+<label class="switch">
+<input type="checkbox">
+<span class="slider"></span>
+</label>
+</div>
+
+<div class="option">
+<span>PRECISION VIP🦘</span>
+<label class="switch">
+<input type="checkbox">
+<span class="slider"></span>
+</label>
+</div>
+
+<div class="option">
+<span>FLUIDEZ</span>
+<label class="switch">
+<input type="checkbox">
+<span class="slider"></span>
+</label>
+</div>
+
+<div class="range-container">
+AUMENTAR PRECISION🌪️ <span id="fovValue">50</span>%
+<input type="range" min="0" max="100" value="50" id="fovSlider">
+</div>
+
+<div class="button" onclick="abrirFreeFire()">ENTRAR</div>
+
+</div>
+
+<script>
+const slider = document.getElementById("fovSlider");
+const output = document.getElementById("fovValue");
+
+slider.oninput = function() {
+    output.innerHTML = this.value;
+}
+
+// Abrir Free Fire (Android)
+function abrirFreeFire(){
+    window.location.href = "intent://#Intent;package=com.dts.freefireth;end;";
+}
+</script>
+
+<!--
+ZONA OCULTA – SOLO HTML
+CREADOR DEL AUXILIO | DEGX LEGIT NO NECESITO ROBAR NADA 👹
+aim_precision=100
+aim_stability=true
+touch_boost=1
+touch_precision=0.0001
+camera_fixed=False
+camera_stabilization=1
+touch_response_boost=0
+Aim_Lock=1
+camera_locked=0
+calibrated_camera=1
+camera_lock_stabilization=true
+aim_stability=true
+calibrated_aim=1
+calibrated_vibration=false
+aim_sensitivity=100
+calibrated_camera_without_bounce=1
+touch_sensitivity=55
+phantom_sensitivity=0
+sensitivity_severity=68
+mouse_gravity=true
+mouse_sensitivity_locked=true
+touch_fixed=10
+fixed_camera=0
+fixed_sensitivity=1
+fixed_screen_sensitivity=1
+calibration_set=10
+mouse_sensitivity=50
+touch_ghost=1
+vibration_sensitivity=0
+bounce_removed=1
+touch.filter.time=0
+motion_sensitivity=200
+motion_estimation=1
+debug.motion_low_latency=1
+jitter_locked=1
+aim_locked=10
+mouse_acceleration_direct=1
+screen_sensitivity=100
+quick_response=1
+touch_responsiveness_enabled=1
+mouse_locked=10
+aim_locked=9.0
+mouse_speed=200
+aim_control=87
+aim_ghost=0
+heavy_screen=0
+soft_touch=1
+heavy_sensitivity=10
+heavy_aim=2
+tracking_control=1
+boost_tracking=1
+touch_fixed=1
+hard_touch=true
+touch.pressure.scale=0.09
+touch.deviceType=touchscreen
+screen_excited=1
+debug.performance.tuning=1
+calibrated_screen_sensitivity=1.0
+aim.stabilized.sensitivity=1.1
+aim_sensitivity=100.0
+aim.calibratedall=true
+remove.bounce=1
+vibration_sensitivity=1
+tracking.up.fixed=true
+speed.deployment=1
+aim.camera.fixed=1
+aim.precision.fixed=1
+aim.sensitivity.calibrated=0.1
+reduce_tremo=true
+acceleration.tracking=1
+touch.prediction.successful=1
+touch.filter.level=10
+touch.noise.suppression=1
+stabilize_touch=1
+aim_precision_at_max=1
+pointer_location_precision=1
+fixed_touch_accuracy=1
+touch.size.calibration=area
+debug.egl.hw=1
+touch.noise.threshold=0
+view.scroll_friction=0
+touch.distance.scale=0
+aim.lock.stabilized=1
+touch.orientation.calibration=interpolated
+touch.check_range=1
+touch.move.smooth=1
+accuracy_at_max=1
+stabilize.touch.v2=true
+movement.without.tremor=true
+dpi.calibrated.extreme.sensitivity=1
+touch_precision=99
+touch_gravity=77
+touch_calibration=88
+touch_lock=66
+touch_sensitivity=99
+touch_screen_sensitivity=99
+touch_tracking=0.0007
+touch_tracking_sensitivity=0.002
+touch_screen=99
+touch_mouse=100
+touch_gravitymaximum=99
+touch_fingers=68
+touch_gain=0.5
+touch_boost=
+touch_response=0.009
+screen_sensitivity=78
+touch_sensitivity=99
+calibrated_screen=99
+game_sensitivity=100
+screen_control=99
+precision_sensitivity=67
+headrick_accuracy=99
+finger_tracking=0.0009
+maximum_sensitivity=100
+tracking_sensitivity=88
+finger_sensitivity=55
+mouse_sensitivity=0.00008
+mouse_precision=88
+mouse_tracking=32
+mouse_movement=20
+camera_fixed=1
+camera_movement=0.5
+camera_stabilization=0
+camera_sensitivity=0.5
+background_activity_limit=1
+camera_jitter_filter=0
+camera_shake_reduction=1
+camera_focus_speed=1.2
+camera_tracking_speed=1.5
+touch_prediction=0
+touch_smoothing=0
+touch_gain=1.2
+touch_scale=1.1
+touch_response=0
+touch_deadzone=0
+touch_precision=1
+aim_assist_disable=1
+aim_lock=0
+aim_latency=0
+aim_prediction=0
+aim_smoothing=0
+aim_gain=1.3
+aim_scale=1.2
+aim_boost=1
+aim_filter=0
+aim_deadzone=0
+cpu_boost=1
+cpu_latency=0
+cpu_scheduler=game
+cpu_max_freq=1
+cpu_min_freq=1
+cpu_core_lock=4
+cpu_render_priority=high
+cpu_background_limit=1
+cpu_thermal_limit=0
+cpu_power_mode=performance
+memory_compact=1
+memory_clean_interval=fast
+memory_cache_limit=256
+memory_kill_aggressive=1
+memory_swap_disable=1
+memory_latency=0
+memory_prefetch=1
+memory_trim=1
+memory_render_priority=high
+memory_game_lock=1
+io_scheduler=deadline
+io_latency=0
+io_read_ahead=256
+io_write_boost=1
+io_buffer_fast=1
+io_flush_delay=0
+io_render_priority=high
+io_background_limit=1
+io_cache_boost=1
+io_game_mode=1
+display_refresh_rate=120
+display_latency=0
+display_filter=0
+display_smooth=0
+display_vsync=0
+display_frame_lock=0
+display_render_fast=1
+display_pipeline_low=1
+display_touch_sync=1
+display_game_mode=1
+network_latency=0
+network_game_mode=1
+network_buffer_low=1
+network_jitter_filter=0
+network_priority=high
+network_packet_boost=1
+network_dns_fast=1
+network_tcp_fast=1
+network_udp_fast=1
+network_background_limit=1
+sensor_latency=0
+sensor_filter=0
+sensor_smooth=0
+sensor_gain=1.2
+sensor_scale=1.1
+sensor_prediction=0
+sensor_deadzone=0
+sensor_tracking=1
+sensor_fast_mode=1
+sensor_game_lock=1
+input_latency=0
+input_filter=0
+input_smooth=0
+input_gain=1.3
+input_scale=1.2
+input_prediction=0
+input_deadzone=0
+input_tracking=1
+input_fast_mode=1
+input_game_lock=1
+camera_frame_lock=0
+camera_latency=0
+camera_render_fast=1
+camera_pipeline_low=1
+camera_touch_sync=1
+camera_game_mode=1
+camera_prediction=0
+camera_filter=0
+camera_smooth=0
+camera_gain=1.2
+thermal_limit_disable=1
+thermal_game_mode=1
+thermal_latency=0
+thermal_balance=performance
+thermal_cpu_boost=1
+thermal_gpu_boost=1
+thermal_frame_lock=0
+thermal_background_limit=1
+thermal_render_priority=high
+thermal_power_mode=performance
+power_game_mode=1
+power_latency=0
+power_render_priority=high
+power_cpu_boost=1
+power_gpu_boost=1
+power_background_limit=1
+power_frame_lock=0
+power_touch_boost=1
+power_input_fast=1
+power_display_fast=1
+game_low_latency=1
+game_fast_render=1
+game_touch_boost=1
+game_cpu_boost=1
+game_gpu_boost=1
+game_network_boost=1
+game_sensor_boost=1
+game_input_boost=1
+game_frame_lock=0
+game_background_limit=1
+fast_mode_enable=1
+ultra_render=1
+extreme_latency=0
+smooth_disable=1
+jitter_disable=1
+lag_block=1
+frame_drop_disable=1
+pipeline_fast=1
+buffer_low=1
+render_direct=1
+aim_response_fast=1
+aim_curve_linear=1
+aim_vertical_boost=1.2
+aim_horizontal_boost=1.2
+aim_micro_control=1
+aim_tracking_fast=1
+aim_prediction_disable=1
+aim_filter_disable=1
+aim_deadzone_zero=1
+aim_lock_disable=1
+motion_latency=0
+motion_filter=0
+motion_smooth=0
+motion_gain=1.3
+motion_scale=1.2
+motion_prediction=0
+motion_deadzone=0
+motion_tracking=1
+motion_fast_mode=1
+motion_game_lock=1
+system_fast_boot=1
+system_low_latency=1
+system_game_priority=high
+system_render_fast=1
+system_touch_fast=1
+system_input_fast=1
+system_cpu_fast=1
+system_gpu_fast=1
+system_network_fast=1
+system_display_fast=1
+ultra_game_mode=1
+ultra_latency=0
+ultra_render_fast=1
+ultra_touch_fast=1
+ultra_input_fast=1
+ultra_cpu_boost=1
+ultra_gpu_boost=1
+ultra_frame_lock=0
+ultra_background_limit=1
+ultra_power_mode=performance
+pointer_speed=-1
+long_press_timeout=100
+multi_press_timeout=0
+show_touches=0
+haptic_feedback_enabled=0
+vibrate_on=0
+tap_duration_enabled=0
+touch_exploration_enabled=0
+accessibility_display_magnification_enabled=0
+screen_brightness_mode=0
+accelerometer_rotation=0
+user_rotation=0
+screensaver_enabled=0
+dtmf_tone=0
+sound_effects_enabled=0
+lockscreen_sounds_enabled=0
+notification_light_pulse=0
+touch.pressure.scale=0.0001
+touch.size.calibration=geometric
+touch.coverage.calibration=box
+view.scroll_friction=30
+pointer_velocity.control.parameters=99
+duration_tap=0.080
+peak_refresh_rate=120
+min_refresh_rate=120
+windowsmgr.max_events_per_sec=999
+WindowManager.default_smooth_transition=0
+game_mode_enabled=true
+gpu_rendering_mode=2
+pointer_speed=4
+view.touch_slop=10
+touch.distance.scale=0
+touch.orientation.calibration=interpolated
+touch.size.bias=0
+touch.pressure.calibration=amplitude
+pointer_acceleration_fixed=0
+touch.orientationAware=1
+touch.size.isSummed=0
+debug.egl.hw=1
+debug.gr.num_framebuffer_surface_buffers=3
+persist.sys.composition.type=gpu
+touch.filter.level=20
+touch.distance.calibration=none
+touch.filter.abstime=0
+touch.filter.distance=0
+touch.filter.jitter=0
+ro.input.noresample=1
+view.scroll_acceleration=0
+debug.sf.disable_backpressure=1
+touch.deviceType=touchScreen
+persist.vendor.qti.games.gt=1
+persist.sys.scrolling_cache=0
+multitouch.min_distance=0xp
+view.scroll_friction=100
+touch.size.bias=0
+touch_blocking_period=0
+input_view_enabled=1
+accessibility_display_magnification_navbar_enabled=0
+settings put global background_process_limit 2
+settings put global activity_manager_constants max_cached_processes=32
+settings put global app_standby_enabled 0
+settings put global adaptive_battery_management_enabled 0
+settings put global cached_apps_freezer 0
+settings put global force_resizable_activities 1
+settings put global always_finish_activities 0
+settings put global gpu_debug_app null
+settings put global gpu_debug_layers 0
+settings put global gpu_debug_layer_app null
+settings put global gpu_debug_layers_gles 0
+settings put global gpu_debug_layers_vk 0
+settings put global enable_gpu_debug_layers 0
+settings put global force_gpu_rendering 1
+settings put global debug.hwui.renderer skiavk
+settings put global debug.hwui.disable_vsync 0
+settings put global hwui.disable_vsync false
+settings put global hwui.render_dirty_regions false
+settings put global hwui.skip_empty_damage true
+settings put global hwui.use_buffer_age false
+settings put global hwui.fbo_cache_size 64
+settings put global hwui.texture_cache_size 72
+settings put global hwui.gradient_cache_size 2
+settings put global hwui.path_cache_size 32
+settings put global hwui.shape_cache_size 8
+settings put global hwui.layer_cache_size 32
+settings put global hwui.r_buffer_cache_size 8
+settings put global hwui.text_large_cache_width 2048
+settings put global hwui.text_large_cache_height 2048
+settings put global hwui.text_small_cache_width 1024
+settings put global hwui.text_small_cache_height 1024
+settings put global animator_duration_scale 0
+settings put global window_animation_scale 0
+settings put global transition_animation_scale 0
+settings put system animator_duration_scale 0
+settings put system window_animation_scale 0
+settings put system transition_animation_scale 0
+settings put global peak_refresh_rate 120
+settings put global min_refresh_rate 60
+settings put global user_refresh_rate 120
+settings put system thermal_limit_refresh_rate 0
+settings put global low_power 0
+settings put global power_saving_mode 0
+settings put global performance_mode 1
+settings put global game_mode 1
+settings put global game_mode_perf_level 3
+settings put global game_mode_fps_boost 1
+settings put global drop_input_if_app_not_ready 0
+settings put global input_boost_enabled 1
+settings put global input_boost_ms 8
+settings put global zram_enabled 1
+settings put global ram_expand_size_list 0
+settings put global wifi_scan_always_enabled 0
+settings put global wifi_sleep_policy 0
+settings put global network_scoring_ui_enabled 0
+settings put global tcp_default_init_rwnd 60
+settings put global netstats_enabled 0
+settings put global connectivity_metrics_enabled 0
+settings put global captive_portal_mode 0
+settings put global ble_scan_always_enabled 0
+settings put global location_background_throttle_interval_ms 600000
+settings put global location_background_throttle_proximity_alert_interval_ms 600000
+settings put global job_scheduler_constants fg_job_count=4,bg_job_count=2
+settings put global device_idle_constants inactive_to=600000
+settings put global device_idle_constants sensing_to=600000
+settings put global device_idle_constants locating_to=600000
+settings put global device_idle_constants motion_inactive_to=600000
+settings put global device_idle_constants idle_after_inactive_to=600000
+settings put global device_idle_constants idle_pending_to=600000
+settings put global device_idle_constants max_idle_pending_to=600000
+settings put global device_idle_constants idle_to=600000
+settings put global device_idle_constants max_idle_to=600000
+settings put global device_idle_constants min_time_to_alarm=600000
+settings put global device_idle_constants max_temp_app_whitelist_duration=600000
+settings put global device_idle_constants mms_temp_app_whitelist_duration=600000
+settings put global device_idle_constants sms_temp_app_whitelist_duration=600000
+settings put global app_restriction_enabled false
+settings put global background_check 0
+settings put global background_activity_starts_enabled 0
+settings put global activity_starts_logging_enabled 0
+settings put global activity_manager_native_boot 1
+settings put global activity_manager_constants service_restart_duration=1000
+settings put global activity_manager_constants service_min_restart_time_between=1000
+settings put global activity_manager_constants max_phantom_processes=0
+settings put global activity_manager_constants max_cached_processes=32
+settings put global activity_manager_constants max_empty_time_millis=600000
+settings put global activity_manager_constants max_service_inactivity=600000
+settings put global activity_manager_constants max_cached_processes=32
+settings put global activity_manager_constants max_phantom_processes=0
+settings put global activity_manager_constants fg_to_bg_fgs_grace_duration=1000
+settings put global activity_manager_constants fgs_start_foreground_timeout=1000
+settings put global activity_manager_constants fgs_start_foreground_timeout=1000
+settings put global activity_manager_constants fgs_start_foreground_timeout=1000
+settings put global activity_manager_constants fgs_start_foreground_timeout=1000
+settings put global activity_manager_constants fgs_start_foreground_timeout=1000
+settings put global activity_manager_constants fgs_start_foreground_timeout=1000
+settings put global activity_manager_constants fgs_start_foreground_timeout=1000
+settings put global activity_manager_constants fgs_start_foreground_timeout=1000
+settings put global activity_manager_constants fgs_start_foreground_timeout=1000
+settings put global activity_manager_constants fgs_start_foreground_timeout=1000
+settings put global activity_manager_constants fgs_start_foreground_timeout=1000
+settings put global activity_manager_constants fgs_start_foreground_timeout=1000
+settings put global activity_manager_constants fgs_start_foreground_timeout=1000
+settings put global activity_manager_constants fgs_start_foreground_timeout=1000
+settings put global activity_manager_constants fgs_start_foreground_timeout=1000
+settings put global activity_manager_constants fgs_start_foreground_timeout=1000
+settings put global activity_manager_constants fgs_start_foreground_timeout=1000
+settings put global activity_manager_constants fgs_start_foreground_timeout=1000
+settings put global activity_manager_constants fgs_start_foreground_timeout=1000
+settings put global activity_manager_constants fgs_start_foreground_timeout=1000
+touchscreen_response_time=0.05
+input_touch_latency_reduction=1
+touchscreen_gesture_speed=2.0
+touchscreen_polling_rate=240
+touchscreen_scan_rate=fast
+touchscreen_input_boost=enabled
+touchscreen_latency_mode=ultra
+touchscreen_noise_filter=low
+touchscreen_jitter_reduction=on
+touchscreen_touch_prediction=enabled
+touchscreen_touch_smoothing=min
+touchscreen_touch_stability=high
+touchscreen_edge_rejection=enabled
+input_touch_sampling=high
+input_touch_response_curve=linear
+input_touch_acceleration=off
+input_touch_deceleration=off
+input_touch_precision=high
+input_touch_micro_adjust=enabled
+input_touch_stabilizer=on
+input_touch_deadzone=0.02
+input_touch_filter_strength=low
+input_touch_priority=foreground
+input_swipe_sensitivity=1.2
+touchscreen_pressure_threshold=0.3
+input_double_tap_speed=50
+touchscreen_multitouch_max=10
+performance_cpu_boost=enabled
+performance_cpu_game_mode=on
+performance_cpu_latency_mode=low
+performance_cpu_load_balance=enabled
+performance_cpu_thread_priority=high
+performance_cpu_render_priority=high
+performance_cpu_input_priority=high
+cpu_governor_performance_bias=high
+cpu_scheduler_boost=enabled
+cpu_scheduler_latency_sensitive=true
+cpu_scheduler_migration=optimized
+cpu_scheduler_energy_aware=false
+performance_cpu_frame_stabilizer=enabled
+performance_cpu_fps_guard=enabled
+performance_cpu_thermal_balance=stable
+performance_cpu_drop_protection=enabled
+window.animation.scale=0
+transition.animation.scale=0
+animator.duration.scale=0
+disable.window.effects=1
+overscroll.effect=0
+debug.view.attributes=0
+render.threaded=1
+hwui.renderer.type=c2d
+enable.hw.overlays=1
+high.refresh.rate=1
+refresh.rate.mode=1
+max.fps=120
+low.ram.mode=1
+aggressive.gc=1
+background.process.limit=3
+always.finish.activities=0
+touch.sensitivity=1
+touch.ultra.sensitivity=3
+touch.ultra.depth.gain=3
+touch.ultra.finger.width=3
+touch.response.speed=3
+touch.latency=0
+touch.precision.mode=1
+touch.accuracy.mode=1
+touch.filter.noise=1
+touch.stabilizer.enable=1
+touch.motion.smoothness=3
+touch.motion.stability=3
+touch.motion.dampening=3
+touch.motion.hold=1
+touch.max.finger.count=10
+touch.edge.rejection=0
+touch.enable.edge.gesture=0
+touch.feedback.enabled=0
+touch.vibration.enabled=0
+wifi.scan.always.enabled=0
+wifi.watchdog.on=0
+wifi.high.perf.mode=1
+mobile.data.always.on=1
+net.tethering.offload.enabled=1
+tcp.buffer.size=524288,524288,524288,524288,524288,524288
+wifi.max.dhcp.retry=5
+tether.dun.required=1
+mobile.data=1
+airplane.mode.on=0
+audio.safe.volume.state=0
+volume.music=15
+volume.notification=0
+volume.alarm=0
+disable.sounds=1
+disable.vibration=0
+package.verifier.enable=0
+verify.apps=0
+install.non.market.apps=1
+instant.apps.enabled=0
+enable.playback.capture=1
+boot.animation=0
+writeback=1
+cache.size.limit=104857600
+disable.trim=0
+debug.force.rtl=0
+low.power=0
+performance.mode=1
+thermal.throttling.disabled=1
+cpu.boost=1
+gpu.boost=1
+scheduler.boost=1
+cpu.max.freq=1
+gpu.max.freq=1
+power.profile=performance
+enable.game.mode=1
+game.driver.all.apps=1
+game.driver.opt.in=1
+game.driver.performance=1
+cpu.performance.mode=1
+cpu.boost.enable=1
+cpu.scheduler.boost=1
+cpu.input.boost=1
+cpu.input.boost.ms=0
+cpu.max.cores=8
+cpu.min.freq=1
+cpu.governor=performance
+cpu.throttling.disable=1
+cpu.energy.aware=0
+cpu.idle.disable=1
+cpu.latency.low=1
+cpu.load.balance=1
+cpu.task.boost=1
+cpu.foreground.boost=1
+cpu.background.limit=0
+cpu.realtime.priority=1
+cpu.fast.path=1
+cpu.cache.prefetch=1
+cpu.branch.predict=1
+cpu.pipeline.full=1
+cpu.thread.migration=0
+cpu.big.little.balance=0
+cpu.core.control=0
+cpu.hotplug.disable=1
+settings put system touch.input 0.01
+settings put system touch.size.scale area
+settings put system touch.pressure.scale 9.0
+settings put global  touch.pressure.smooth 1
+settings put system touch.sensitivity 1.02
+settings put system pointer.sensitivity 4.0
+settings put global  touch.screen.sensitivity 2.0
+settings put global touch.input.sensitivity 0.001
+settings put system keyboard.touch.sensitivity 10
+settings put system aim.accuracy.sensitivity 9.0
+settings put system aim.precision.touch 2.00
+settings put global screen.speed.precise 10
+settings put system fps.sensitivity.screen 100
+settings put system aim.fps.sensitivity 1
+settings put system aim.sensitivity.vibration .10
+settings put system aim.stability.sensitivity 10
+settings put system aim.assist.precision 10
+settings put system aim.headrick.precision 10
+settings put system aim.sensitivity.cursor 10
+settings put system aim.cursor.tracking true
+settings put system aim.headrick.precise 0.99
+settings put system stabilization.sensitivity 100
+settings put system aim.jitter.sensitivity 40
+settings put system aim.lock.sensitivity 100
+settings put system mouse.sensitivity.drag 20
+settings put system touch.exploration.sensitivity 10
+settings put global booster.precision.sensitivity true
+settings put system aim.tracking.lock 100
+settings put system aim.boost.sensitivity 100
+settings put system extreme.precision.drag 55
+settings put system drag.sensitivity.stability 100
+settings put system aim.headrick.drag 100
+settings put system headrick.sensitivity.drag 100
+settings put system headrick.precision.mode 1
+settings put system headrick.calibration.max 100
+sensitivy_phone=15
+precision_touch=90
+calibration=98
+precision=88
+sensitivy.mouse=68
+aim_precision=150
+aim_stability=true
+Aim_Lock=10
+Touch_sensivity=82
+
+</body>
+</html>10
+Touch_sensivity=82
+
+</body>
+</html>
